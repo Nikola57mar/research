@@ -1,64 +1,164 @@
 <!DOCTYPE html>
 <html lang="sl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>AI kot zaupnik | Nikola Marinković</title>
-
-    <link rel="stylesheet" href="../../style.css">
-    <link rel="icon" href="../../favicon.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ko psihoterapevta zamenja ekran | Nikola Marinković</title>
+  <meta name="description" content="Polovica anketirancev je umetni inteligenci že zaupala osebne težave ali čustva, vendar jih skoraj dve tretjini meni, da ta ne more nadomestiti človeškega zaupnika.">
+  <meta name="author" content="Nikola Marinković">
+  <meta name="theme-color" content="#2b3517">
+  <link rel="canonical" href="https://research.nikolamarinkovic.si/raziskave/ai-kot-zaupnik/">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="sl_SI">
+  <meta property="og:title" content="Ko psihoterapevta zamenja ekran">
+  <meta property="og:description" content="Raziskava o zaupanju umetni inteligenci in človeku.">
+  <meta property="og:image" content="https://research.nikolamarinkovic.si/raziskave/ai-kot-zaupnik/naslovna.webp">
+  <meta property="og:url" content="https://research.nikolamarinkovic.si/raziskave/ai-kot-zaupnik/">
+  <meta property="article:published_time" content="2026-12-20">
+  <link rel="icon" href="../../favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    [hidden] { display: none !important; }
+    .story-page { padding-bottom: 3rem; }
+    .story-head { margin-bottom: 1.5rem; }
+    .story-head .eyebrow { margin-bottom: .8rem; }
+    .story-head h1 { font-size: clamp(2.4rem, 6vw, 4.5rem); line-height: 1.04; letter-spacing: -.035em; }
+    .story-head .lead { max-width: 62ch; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.55; color: var(--ink, #efebd8); }
+    .story-head .byline { color: var(--muted, #b9b99a); font-size: .95rem; }
+    .story-photo { margin: 0 0 2.5rem; }
+    .story-photo img { width: 100%; height: auto; display: block; border: 1px solid var(--line, #77703e); }
+    .story-photo figcaption { margin-top: .6rem; color: var(--muted, #b9b99a); font-size: .875rem; }
+    .story-body { max-width: 48rem; margin-inline: auto; font-size: clamp(1rem, 1.6vw, 1.15rem); line-height: 1.78; }
+    .story-body section { margin: 2.8rem 0 0; scroll-margin-top: 1rem; }
+    .story-body p { margin: 0 0 1.2em; }
+    .story-body h2 { font-size: clamp(1.45rem, 3vw, 2rem); margin: 0 0 .85em; line-height: 1.25; }
+    .story-body blockquote { margin: 1.4rem 0; padding: 1rem 1.35rem; background: var(--paper, #364320); border-left: 4px solid var(--gold, #d4af37); font-style: italic; }
+    .story-body blockquote p { margin: 0; }
+    .story-body .citation { font-size: .82em; white-space: nowrap; text-decoration: none; }
+    .story-body .citation:hover { text-decoration: underline; }
+    .story-body .limit { border-left: 2px solid var(--gold, #d4af37); color: var(--muted, #b9b99a); padding-left: 1rem; font-size: .94em; }
+    .story-body .support { background: var(--paper, #364320); padding: 1.4rem; border: 1px solid var(--line, #77703e); }
+    .story-body ul, .story-body ol { padding-left: 1.35rem; }
+    .story-body li { margin-bottom: .65rem; }
+    .story-body .sources { font-size: .95rem; overflow-wrap: anywhere; }
+    .story-body .sources li { scroll-margin-top: 1rem; }
+    .story-body .method { border-top: 1px solid var(--line, #77703e); padding-top: 1.5rem; color: var(--muted, #b9b99a); font-size: .95rem; }
+    .story-body .feedback-form { margin-top: 1rem; border: 1px solid var(--gold, #d4af37); overflow: hidden; border-radius: 6px; }
+    .story-body .feedback-form iframe { display: block; width: 100%; border: 0; }
+    @media (max-width: 43rem) { .story-head .lead { margin-top: 1rem; } .story-body .support { padding: 1rem; } }
+  </style>
 </head>
 <body>
+  <a class="skip" href="#vsebina">Preskoči na vsebino</a>
+  <header class="top wrap">
+    <a class="brand" href="../../" aria-label="Research – naslovnica">
+      <img src="../../logo-m-gold.png" alt="" width="34" height="42">
+      <span>nikolamarinkovic.si<small>Research</small></span>
+    </a>
+    <nav aria-label="Glavna navigacija">
+      <a href="../../#raziskave">Raziskave</a>
+      <a href="https://nikolamarinkovic.si/">Portfolio ↗</a>
+    </nav>
+  </header>
+  <main class="wrap story-page" id="vsebina">
+    <a class="back" href="../../#raziskave">← Vse raziskave</a>
+    <article>
+      <header class="article-head story-head">
+        <p class="eyebrow">AI kot zaupnik · Mediji in družba</p>
+        <h1>Ko psihoterapevta zamenja ekran</h1>
+        <p class="lead"><strong>Polovica anketirancev je umetni inteligenci že zaupala osebne težave ali čustva, vendar jih skoraj dve tretjini meni, da ta ne more nadomestiti človeškega zaupnika.</strong></p>
+        <p class="byline">Avtor: Nikola Marinković | <time datetime="2026-12-20">20. december 2026</time></p>
+      </header>
+      <figure class="story-photo">
+        <img src="naslovna.webp" width="1672" height="941" alt="Oseba se pogovarja prek telefona, nasproti nje pa stoji prazen terapevtski naslanjač.">
+        <figcaption>Ilustrativna fotografija, ustvarjena z umetno inteligenco (ChatGPT, 2026). Ne prikazuje resničnega dogodka.</figcaption>
+      </figure>
+      <div class="story-body">
+        <p>Ni skrivnost, da ljudje v današnjem času uporabljajo umetno inteligenco pri reševanju takšnih ali drugačnih vsakodnevnih problemov. Ampak kaj, če bi ljudje pri umetni inteligenci iskali tudi pomoč pri obvladovanju svojih čustev ter reševanju osebnih stisk ali težav?</p>
+        <p>Po podatkih anonimne ankete, izvedene decembra 2026, v kateri je sodelovalo 26 udeležencev, se je točno polovica anketirancev z umetno inteligenco (UI) že pogovarjala o čustvenih ali osebnih težavah. Med razlogi za takšno uporabo so anketiranci najpogosteje navedli stalno dostopnost in občutek neobsojanja, nekateri pa tudi možnost lažjega izražanja svojih misli. Stalna dostopnost UI posameznikom omogoča komunikacijo tudi v poznih urah, ko morda nimajo na voljo drugega sogovornika. <a class="citation" href="#vir-1">[1]</a></p>
+        <p>65,4 % anketirancev meni, da UI ne more nadomestiti sočloveka kot zaupnika, medtem ko jih 15,4 % meni nasprotno, prav toliko se s to možnostjo delno strinja, preostali pa niso prepričani. Pri vprašanju, komu bolj zaupajo svoje osebne težave in čustva, je 7,7 % anketirancev odgovorilo, da ne zaupajo nikomur. <a class="citation" href="#vir-1">[1]</a></p>
+        <p class="limit">Rezultati ankete zaradi majhnega in nereprezentativnega vzorca ne odražajo nujno stališč širše javnosti.</p>
 
-    <header class="top wrap">
-        <a class="brand" href="../../">
-            <img src="../../logo-m-gold.png" alt="Logotip">
-            <span>nikolamarinkovic.si<small>Research</small></span>
-        </a>
-    </header>
-
-    <main class="wrap">
-        <a class="back" href="../../">← Vse raziskave</a>
-
-        <header class="article-head">
-            <span class="status">V pripravi</span>
-            <h1>AI kot zaupnik<span class="gold">.</span></h1>
-            <p class="lead">
-                Ali umetni inteligenci zaupamo bolj kot ljudem?
-            </p>
-            <p class="byline">Nikola Marinković</p>
-        </header>
-
-        <section class="section">
-            <h2>Novinarski članek</h2>
-            <p class="pending">
-                Članek bo objavljen po zaključku raziskave.
-            </p>
+        <section id="oglasevanje">
+          <h2>Oglaševanje lahko dostopnega »psihoterapevta«</h2>
+          <p>Pojav uporabe umetne inteligence kot terapevta je opazen tudi na družbenih omrežjih. Med pregledovanjem vsebin na TikToku sem naletel na natančna navodila in pozive (angl. <em>prompts</em>), s katerimi naj bi uporabniki svojega agenta UI spremenili v »brezplačnega psihoterapevta«, dostopnega 24 ur na dan.</p>
+          <p>Komentarji pod tovrstnimi vsebinami so različni. Nekateri uporabniki dvomijo o znanstveni utemeljenosti uporabe UI kot terapevta, drugi pa so navdušeni nad rezultati, ki jih po njihovih navedbah prinaša takšna uporaba. Spet drugi priznavajo, da je UI lahko koristno orodje, vendar opozarjajo, da ne more nadomestiti strokovne pomoči. <a class="citation" href="#vir-2">[2]</a></p>
+          <p>Na spletu se pojavljajo tudi platforme, kot sta Venty AI in Therapeak, ki potrebo po čustveni podpori spreminjajo v poslovno priložnost. S posebej zasnovanimi programi uporabnikom ponujajo pogovore z umetno inteligenco, pri čemer so nekatere storitve dostopne prek plačljivih naročnin.</p>
+          <p>Ob tem je pomembno poudariti, da ponudnika v opisih oziroma pogojih uporabe opozarjata, da njune storitve niso nadomestilo za strokovno psihoterapevtsko pomoč. <a class="citation" href="#vir-3">[3</a>, <a class="citation" href="#vir-4">4</a>, <a class="citation" href="#vir-5">5]</a></p>
+          <p>Med iskanjem psihoterapevta ali psihologa za pridobitev strokovnega mnenja na to temo sem tudi sam naletel na platformo Therapeak. Ob tem se mi je zastavilo vprašanje, ali bi takšna ponudba lahko pritegnila tudi osebo v duševni stiski, še preden bi ta našla ustreznega strokovnjaka. Dejanskega vpliva takšnih ponudb na odločitve posameznikov v okviru raziskave nisem preverjal.</p>
         </section>
-        <section id="odzivi" class="section" hidden>
 
-    <h2>Povratne informacije</h2>
+        <section id="strokovnjak">
+          <h2>Pogled strokovnjaka na to temo</h2>
+          <p>V okviru raziskave sem iskal tudi strokovno mnenje o tej aktualni temi. Na svoje povpraševanje sem 16. decembra 2026 prejel pisni odgovor psihoterapevta, ki je predstavil svoja stališča in osebne izkušnje iz psihoterapevtske prakse.</p>
+          <p>Nekateri njegovi pogledi se ujemajo z odgovori anketirancev:</p>
+          <blockquote><p>»V primeru UI ni neposrednega človeškega stika, ki je v primeru težjih življenjski preizkušenj lahko postal grožnja.«</p></blockquote>
+          <p>Strinja se, da lahko UI posamezniku pomaga pri umirjanju in pridobivanju koristnih informacij, kot so tehnike za obvladovanje stresa, vendar opozarja tudi na možnost razvoja odvisnosti od tovrstne komunikacije.</p>
+          <blockquote><p>»Posploševanje lahko vodi v retravmatizacijo in nepotrebna poslabšanja stanja človeka, ki potrebuje pomoč.«</p></blockquote>
+          <p>Iz njegovega mnenja sklepam, da splošni način komunikacije UI ni vedno primeren za posameznika, saj ne upošteva nujno vseh okoliščin njegovega življenja.</p>
+          <p>Psihoterapevt poudarja, da gre za njegova osebna razmišljanja in ne za ugotovitve, potrjene z znanstvenimi raziskavami. <a class="citation" href="#vir-6">[6]</a></p>
+        </section>
 
-    <p>
-        Vaše mnenje mi pomaga izboljšati
-        prihodnje raziskovalne in novinarske vsebine.
-    </p>
+        <section id="podatki">
+          <h2>Komu gredo vsi ti podatki?</h2>
+          <p>Eno od vprašanj, ki jih je izpostavil psihoterapevt, se nanaša na zagotavljanje dejanske zaupnosti pri posredovanju občutljivih informacij umetni inteligenci. Njegova skrb se nanaša tudi na vprašanje, kdo lahko zagotavlja zaupnost podatkov, ki jih uporabniki posredujejo tem programom. <a class="citation" href="#vir-6">[6]</a></p>
+          <p>Podobna skrb se je pojavila tudi v odgovoru enega izmed anketirancev:</p>
+          <blockquote><p>»mislim nea ves kam grejo te podatki rajse ne bi« <a class="citation" href="#vir-1">[1]</a></p></blockquote>
+          <p>Pri uporabi umetne inteligence kot zaupnika se tako odpira še eno pomembno vprašanje: kam gredo informacije, ki jih zaupamo umetni inteligenci, kdo ima do njih dostop in kako se uporabljajo?</p>
+          <p>UI nam je lahko v pomoč na različne načine. Pomaga nam lahko pri vsakodnevnih opravilih, pridobivanju informacij in reševanju težav, s katerimi se srečujemo v življenju. Ko pa pride do resnejše duševne stiske, je pomembno poiskati pomoč ustreznega strokovnjaka. Umetna inteligenca je lahko pripomoček, vendar ni nadomestilo za psihoterapevta ali pristni človeški odnos. <a class="citation" href="#vir-6">[6</a>, <a class="citation" href="#vir-7">7]</a></p>
+        </section>
 
-    <div class="feedback-form">
-        <iframe
-            src="https://docs.google.com/forms/d/e/1FAIpQLSeHugIcBfobZu7z9ouJ9uZNev04XvWmS-Geg7T9CJtxV3rY1g/viewform?embedded=true"
-            width="100%"
-            height="1200"
-            frameborder="0"
-            loading="lazy"
-            title="Vprašalnik za povratne informacije">
-            Nalaganje obrazca...
-        </iframe>
-    </div>
+        <section id="pomoc" class="support">
+          <h2>Kje poiskati pomoč?</h2>
+          <p>Če se vam zdi, da vaše stiske ostajajo neslišane, se lahko obrnete na strokovnjaka ali poiščete podporo prek naslednjih kontaktov:</p>
+          <ul>
+            <li><strong>Zaupni telefon Samarijan:</strong> <a href="tel:116123">116 123</a> – brezplačno, 24 ur na dan. <a class="citation" href="#vir-8">[8]</a></li>
+            <li><strong>TOM telefon za otroke in mladostnike:</strong> <a href="tel:116111">116 111</a> – vsak dan med 12. in 20. uro. <a class="citation" href="#vir-9">[9]</a></li>
+            <li><strong>Nujna medicinska pomoč:</strong> <a href="tel:112">112</a> – ob neposredni nevarnosti za življenje ali zdravje. <a class="citation" href="#vir-10">[10]</a></li>
+          </ul>
+        </section>
 
-</section>
-    </main>
+        <section id="viri" class="sources">
+          <h2>Viri</h2>
+          <ol>
+            <li id="vir-1">Marinković, N. (2026). <em>UI kot zaupnik.</em> Lastna anonimna anketa, december 2026 (n = 26).</li>
+            <li id="vir-2">Marinković, N. (2026). Lastna analiza videoposnetkov in komentarjev na družbenem omrežju TikTok, december 2026. <a href="https://vm.tiktok.com/ZN8XTE2Ln/">Povezava do ene izmed analiziranih objav</a>.</li>
+            <li id="vir-3">Venty AI. <a href="https://play.google.com/store/apps/details?id=com.base69ce0c40df70ef1ba348559b.app"><em>Venty AI: Vent &amp; Feel Heard.</em></a></li>
+            <li id="vir-4">Therapeak. <a href="https://www.therapeak.com/en/faq"><em>Frequently Asked Questions.</em></a></li>
+            <li id="vir-5">Therapeak. <a href="https://www.therapeak.com/en/terms"><em>Terms of Service.</em></a></li>
+            <li id="vir-6">Anonimizirani psihoterapevt. (16. 12. 2026). <em>Pisni odgovor na vprašanja o uporabi umetne inteligence kot zaupnika.</em> Osebna komunikacija.</li>
+            <li id="vir-7">American Psychological Association. <a href="https://www.apa.org/topics/artificial-intelligence-machine-learning/guide-navigating-ai"><em>APA Guide to Navigating AI-Generated Advice Thoughtfully and Safely.</em></a></li>
+            <li id="vir-8"><a href="http://www.telefon-samarijan.si/">Zaupni telefon Samarijan</a>.</li>
+            <li id="vir-9"><a href="https://www.e-tom.si/kaj-je-tom/">TOM telefon – telefon za otroke in mladostnike</a>.</li>
+            <li id="vir-10">Republika Slovenija. <a href="https://www.gov.si/teme/klic-v-sili/">Klici v sili – GOV.SI</a>.</li>
+          </ol>
+          <p><em>Datum preverjanja spletnih virov 3–5 in 7–10: 20. 12. 2026.</em></p>
+        </section>
 
+        <section id="nastanek" class="method">
+          <h2>O nastanku članka</h2>
+          <p>Članek je nastal na podlagi lastnega raziskovalnega dela avtorja v okviru seminarske naloge pri predmetu Mediji in komuniciranje na Fakulteti za uporabne družbene študije. Umetna inteligenca je bila uporabljena za jezikovno urejanje, pomoč pri preverjanju informacij in ustvarjanje ilustrativne fotografije.</p>
+        </section>
+
+        <!-- Ob objavi celotne raziskave sem dodaj karusel in grafikone. -->
+        <!-- Ko je celotna raziskava pripravljena, odstrani hidden in v Google Forms vključi sprejemanje odzivov. -->
+        <section id="odzivi" hidden>
+          <h2>Povratne informacije</h2>
+          <p>Vaše mnenje mi pomaga izboljšati prihodnje raziskovalne in novinarske vsebine.</p>
+          <div class="feedback-form">
+            <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeHugIcBfobZu7z9ouJ9uZNev04XvWmS-Geg7T9CJtxV3rY1g/viewform?embedded=true" width="100%" height="1500" loading="lazy" title="Vprašalnik za povratne informacije"></iframe>
+          </div>
+          <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSeHugIcBfobZu7z9ouJ9uZNev04XvWmS-Geg7T9CJtxV3rY1g/viewform">Odpri obrazec posebej</a></p>
+        </section>
+      </div>
+    </article>
+  </main>
+  <footer class="wrap foot">
+    <a class="foot-brand" href="../../"><img src="../../logo-m-gold.png" alt="" width="28" height="34"><span>© 2026 Nikola Marinković</span></a>
+    <a href="https://nikolamarinkovic.si/">Osebni portfolio ↗</a>
+  </footer>
 </body>
 </html>
