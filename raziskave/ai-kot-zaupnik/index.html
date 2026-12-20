@@ -192,5 +192,41 @@
     <a class="foot-brand" href="../../"><img src="../../logo-m-gold.png" alt="" width="28" height="34"><span>© 2026 Nikola Marinković</span></a>
     <a href="https://nikolamarinkovic.si/">Osebni portfolio ↗</a>
   </footer>
+  <script>
+const track = document.getElementById("carouselTrack");
+const slides = track.querySelectorAll("img");
+const counter = document.getElementById("slideCounter");
+const prev = document.getElementById("prevSlide");
+const next = document.getElementById("nextSlide");
+
+let current = 0;
+
+function updateControls() {
+    counter.textContent = `${current + 1} / ${slides.length}`;
+    prev.disabled = current === 0;
+    next.disabled = current === slides.length - 1;
+}
+
+function moveSlide(direction) {
+    const target = Math.max(
+        0,
+        Math.min(slides.length - 1, current + direction)
+    );
+
+    track.scrollTo({
+        left: target * track.clientWidth
+    });
+}
+
+prev.addEventListener("click", () => moveSlide(-1));
+next.addEventListener("click", () => moveSlide(1));
+
+track.addEventListener("scroll", () => {
+    current = Math.round(track.scrollLeft / track.clientWidth);
+    updateControls();
+}, { passive: true });
+
+updateControls();
+</script>
 </body>
 </html>
