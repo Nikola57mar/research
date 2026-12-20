@@ -134,3 +134,69 @@ h3 { font-size: 1.75rem; font-weight: 800; line-height: 1.15; }
     color: #efebd8;
     font-size: 11px;
 }
+.research-carousel {
+    max-width: 500px;
+    margin: 2rem auto 1rem;
+}
+
+.carousel-track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    border: 1px solid #d4af37;
+}
+
+.carousel-track::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-track img {
+    display: block;
+    flex: 0 0 100%;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: contain;
+    scroll-snap-align: start;
+}
+
+.carousel-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.carousel-controls button {
+    background: #d4af37;
+    color: #2b3517;
+    border: none;
+    padding: 12px 20px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.carousel-controls button:hover {
+    background: #efebd8;
+}
+
+.carousel-controls button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+.carousel-note {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #b9b99a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .carousel-track {
+        scroll-behavior: auto;
+    }
+}
