@@ -142,10 +142,42 @@
           <h2>O nastanku članka</h2>
           <p>Članek je nastal na podlagi lastnega raziskovalnega dela avtorja v okviru seminarske naloge pri predmetu Mediji in komuniciranje na Fakulteti za uporabne družbene študije. Umetna inteligenca je bila uporabljena za jezikovno urejanje, pomoč pri preverjanju informacij in ustvarjanje ilustrativne fotografije.</p>
         </section>
+        <section id="karusel">
+    <h2>Raziskava v osmih karticah</h2>
 
-        <!-- Ob objavi celotne raziskave sem dodaj karusel in grafikone. -->
+    <div class="research-carousel">
+
+        <div class="carousel-track" id="carouselTrack"
+             tabindex="0" aria-label="Karusel raziskave">
+            <img src="karusel-1.png" alt="Naslovnica raziskave">
+            <img src="karusel-2.png" alt="Polovica anketirancev je UI že zaupala osebne težave">
+            <img src="karusel-3.png" alt="Razlogi za zaupanje umetni inteligenci">
+            <img src="karusel-4.png" alt="65,4 odstotka meni, da UI ne more nadomestiti človeka">
+            <img src="karusel-5.png" alt="Medijski vidik raziskave">
+            <img src="karusel-6.png" alt="Mnenje psihoterapevta">
+            <img src="karusel-7.png" alt="Vprašanje zasebnosti podatkov">
+            <img src="karusel-8.png" alt="Zaključek raziskave in kontakti za pomoč">
+        </div>
+
+        <div class="carousel-controls">
+            <button type="button" id="prevSlide"
+                    aria-label="Prejšnja kartica">❮</button>
+
+            <span id="slideCounter" aria-live="polite">1 / 8</span>
+
+            <button type="button" id="nextSlide"
+                    aria-label="Naslednja kartica">❯</button>
+        </div>
+
+    </div>
+
+    <p class="carousel-note">
+        Vir: lastna anonimna anketa (n = 26).
+        Vzorec ni reprezentativen.
+    </p>
+</section>
         <!-- Ko je celotna raziskava pripravljena, odstrani hidden in v Google Forms vključi sprejemanje odzivov. -->
-        <section id="odzivi" hidden>
+        <section id="odzivi">
           <h2>Povratne informacije</h2>
           <p>Vaše mnenje mi pomaga izboljšati prihodnje raziskovalne in novinarske vsebine.</p>
           <div class="feedback-form">
